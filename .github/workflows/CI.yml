@@ -118,7 +118,7 @@ jobs:
           DOCUMENTER_KEY: ${{ secrets.DOCUMENTER_KEY }}
       # A pull request from a fork has a read-only token, so it can neither comment nor
       # deploy a preview.
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         if: >-
             github.event_name == 'pull_request'
             && github.event.pull_request.head.repo.full_name == github.repository
